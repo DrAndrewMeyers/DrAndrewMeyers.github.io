@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products &amp; Services — Dr. Andrew Meyers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="project.html">Project</a>
+    <a href="support.html">Support</a>
+    <a href="expenses.html">Expenses</a>
+  </nav>
+
+  <main class="wrap">
+    <div class="btn-row">
+      <a class="btn btn-ghost btn-small" href="support.html">&larr; Back to Support</a>
+      <a class="btn btn-ghost btn-small" href="index.html">Return Home</a>
+    </div>
+
+    <h1>Products and Services</h1>
+    <p class="eyebrow">Every purchase funds artificial gravity research. See the <a href="index.html#goal">Current Goal</a>.</p>
+
+    <div class="keychain-banner">
+      <strong>Orders of $10,000 or more</strong> receive a special numbered
+      collectible keychain, one of 1,000.
+    </div>
+
+    <nav class="cat-tabs" id="cat-tabs" aria-label="Product categories"></nav>
+
+    <noscript><p>Please turn on JavaScript to see prices and the order calculator.</p></noscript>
+    <div id="catalog"></div>
+
+    <section class="order panel" id="order" aria-labelledby="order-heading">
+      <h2 id="order-heading" style="margin-top:0;">How to order</h2>
+      <ol class="steps">
+        <li>Choose quantities above. Your total appears below.</li>
+        <li>Enter your email address twice, then press Copy note.</li>
+        <li>Open Cash App, scan the QR code below, and enter the exact total.</li>
+        <li>Paste the note into the Cash App note, add your
+          <strong>shipping address</strong>, and send.</li>
+      </ol>
+
+      <dl class="totals">
+        <div><dt>Products</dt><dd id="t-sub">$0.00</dd></div>
+        <div><dt>Nevada sales tax on products (<span class="tax-rate">7.6%</span>)</dt><dd id="t-tax">$0.00</dd></div>
+        <div><dt>Services (no sales tax)</dt><dd id="t-svc">$0.00</dd></div>
+        <div class="grand"><dt>Total to send</dt><dd id="t-total">$0.00</dd></div>
+      </dl>
+      <p class="keychain-msg" id="keychain-msg" hidden>
+        This order qualifies for a numbered collectible keychain.
+      </p>
+
+      <div class="email-fields">
+        <label class="note-label" for="email">Your email address</label>
+        <input type="email" id="email" maxlength="254" autocomplete="email" inputmode="email" required>
+        <label class="note-label" for="email2">Confirm your email address</label>
+        <input type="email" id="email2" maxlength="254" autocomplete="off" inputmode="email" required>
+        <p class="field-error" id="email-error" role="alert" hidden></p>
+        <p class="email-note">A copy of your order will be emailed to you and to
+          Andrew Meyers LLC after your payment arrives.</p>
+      </div>
+
+      <label class="note-label" for="order-note">Cash App note (add your shipping address at the end)</label>
+      <textarea id="order-note" rows="3" readonly placeholder="Pick a quantity above to build your note."></textarea>
+      <div class="btn-row">
+        <button class="btn" type="button" id="copy-note">Copy note</button>
+        <span class="copied" id="copied" hidden>Copied</span>
+      </div>
+
+      <div class="cashapp-wrapper">
+        <img src="cashapp.jpg" alt="Cash App QR Code and Payment Details"
+             style="display:block; margin:0 auto; max-width:100%; max-height:52vh; width:auto; height:auto;">
+      </div>
+      <div class="mail-in">
+        <p>Or mail your order or donation (check or money order) to:</p>
+        <address>Andrew Meyers LLC<br>PO Box 65<br>Pahrump, NV 89041</address>
+        <p class="no-tax">Include the products you want and your shipping address.</p>
+      </div>
+      <p class="fine-print">
+        Sold by Andrew Meyers LLC. Payments go through Cash App or mail only; this site
+        never collects card or bank details. Nothing you type here is saved or sent.
+      </p>
+    </section>
+
+    <div class="btn-row">
+      <a class="btn btn-ghost btn-small" href="support.html">&larr; Back to Support</a>
+      <a class="btn btn-ghost btn-small" href="index.html">Return Home</a>
+    </div>
+
+    <footer>Dr. Andrew Meyers</footer>
+  </main>
+
+  <script src="products.js"></script>
+</body>
+</html>

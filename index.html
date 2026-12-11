@@ -15,37 +15,101 @@
     <a href="expenses.html">Expenses</a>
   </nav>
 
+  <div class="top-shop">
+    <a class="btn btn-small" href="products.html">Products &amp; Services</a>
+  </div>
+
+
   <main class="wrap">
     <h1>Dr. Andrew Meyers</h1>
     <p class="eyebrow">Electrical &amp; Mechanical Engineering</p>
 
     <p>
-      I've been chasing one question for most of my life: what would it actually
-      take to give a spacecraft, a habitat, or eventually a whole world its own
-      gravity? That question is what pulled me into engineering, and it's still
-      the thread running through everything I build.
+      For the last 30 years I have been working on the idea of artificial
+      gravity. In early 2026, I successfully prototyped and tested a tiny
+      artificial gravity machine, completing Phase 1.
     </p>
 
     <p>
-      Right now I'm studying electrical and mechanical engineering, with an eye
-      toward chemical engineering and physics as the next steps. I'm also
-      Tripoli Level 1 certified in high-power rocketry, which has been my
-      hands-on way of learning propulsion, structures, and flight systems from
-      the ground up rather than only from a textbook.
+      I am currently studying electrical and mechanical engineering, with
+      plans for chemical engineering and physics. I am also Tripoli Level 1
+      certified in high-power rocketry, which has provided me hands-on
+      experience in propulsion, structures, and flight systems.
     </p>
 
-    <div class="panel">
-      <h2 style="margin-top:0;">What this site covers</h2>
-      <ul class="plain">
-        <li><strong>Project</strong> — the long-term artificial gravity and
-          orbital engineering roadmap I've been developing.</li>
-        <li><strong>Support</strong> — where to support my work as it
-          progresses.</li>
-      </ul>
-    </div>
+    <!-- ===== GOAL THERMOMETER =====
+         To update the thermometer, change ONLY the three numbers in
+         data-invested, data-raised and data-goal below (whole dollars, no commas).
+         data-invested = TOTAL invested so far, including what was raised (2,160,424 as of Dec 10, 2026) (fills the bottom, dark purple)
+         data-raised   = the part of that total raised since Jan 1, 2026 (110,424; already included above) (fills on top, bright purple)
+         data-goal     = the total the thermometer counts up to -->
+    <section id="goal" class="goal" aria-labelledby="goal-heading">
+      <h2 id="goal-heading">Current Goal</h2>
+      <p class="goal-lead">
+        <strong>$12 Million</strong> total capital required for Phase 2
+        artificial gravity research. Over <strong>$2.1 Million</strong>
+        invested as of December 2026, and <strong>$10 Million</strong> will
+        fund Phase 2: small-model prototyping, a CubeSat, education, and new
+        inventions.
+      </p>
+
+      <div class="thermo-card"
+           data-invested="2160424"
+           data-raised="110424"
+           data-goal="12000000">
+
+        <div class="thermo" role="img" id="thermo"
+             aria-label="Goal thermometer: $2,160,424 invested as of December 10, 2026, of a $12 Million goal.">
+          <div class="thermo-tube">
+            <div class="thermo-fill thermo-fill-invested" id="fill-invested"></div>
+            <div class="thermo-fill thermo-fill-raised" id="fill-raised"></div>
+          </div>
+          <div class="thermo-bulb"></div>
+          <ol class="thermo-scale" aria-hidden="true">
+            <li style="bottom:100%">$12M</li>
+            <li style="bottom:83.333%">$10M</li>
+            <li style="bottom:66.667%">$8M</li>
+            <li style="bottom:50%">$6M</li>
+            <li style="bottom:33.333%">$4M</li>
+            <li style="bottom:16.667%">$2M</li>
+            <li style="bottom:0%">$0</li>
+          </ol>
+        </div>
+
+        <dl class="thermo-numbers">
+          <div class="num num-goal">
+            <dt>Goal</dt>
+            <dd id="n-goal">$12,000,000</dd>
+          </div>
+          <div class="num">
+            <dt><span class="swatch swatch-raised"></span>Raised since Jan 1, 2026</dt>
+            <dd id="n-raised">$110,424</dd>
+          </div>
+          <div class="num">
+            <dt><span class="swatch swatch-invested"></span>Already invested as of Dec 10, 2026</dt>
+            <dd id="n-invested">$2,160,424</dd>
+          </div>
+          <div class="num">
+            <dt>Still needed</dt>
+            <dd id="n-left">$9,839,576</dd>
+          </div>
+        </dl>
+      </div>
+
+      <p class="goal-note">
+        Every order or donation of $10,000 or more receives a numbered
+        collectible keychain, one of 1,000.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn" href="support.html">Support the Goal</a>
+        <a class="btn btn-ghost" href="products.html">Products &amp; Services</a>
+      </div>
+    </section>
 
     <footer>Dr. Andrew Meyers</footer>
   </main>
 
+  <script src="goal.js"></script>
 </body>
 </html>
